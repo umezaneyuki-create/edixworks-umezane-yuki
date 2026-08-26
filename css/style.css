@@ -163,6 +163,12 @@ img { display: block; max-width: 100%; }
   font-weight: 600;
   line-height: 1.35;
 }
+.work-card p {
+  margin: 0;
+  font-size: .82vw;
+  line-height: 1.45;
+  text-align: left;
+}
 .work-card span {
   display: inline-block;
   padding: .22vw .68vw .3vw;
@@ -261,6 +267,7 @@ footer span {
   .works { padding-top: 24px; padding-bottom: 128px; }
   .works-grid { width: 1038px; margin-top: 64px; column-gap: 59px; row-gap: 63px; }
   .work-card h3 { margin: 18px 0 14px; font-size: 18px; }
+  .work-card p { font-size: 12px; }
   .work-card span { padding: 3px 10px 4px; font-size: 10px; }
   .button { width: 170px; height: 37px; margin-top: 86px; font-size: 12px; }
   .about { min-height: 449px; padding-top: 80px; }
