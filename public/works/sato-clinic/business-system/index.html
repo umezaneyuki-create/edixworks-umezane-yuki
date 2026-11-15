@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#024D50">
+<meta name="description" content="佐藤医院の業務機能・システム連動の制作実績。患者側のWeb予約・お問い合わせから医院側の管理機能までを紹介します。">
+<title>佐藤医院｜業務機能・システム連動 - Yuki Umezane Works</title>
+<style>
+:root{
+  --aquamarine:#80FFD6;--bright:#02F8C5;--cadet:#5F9F9F;--caribbean:#00CC9B;
+  --teal:#009292;--crystal:#01637E;--deep:#035D5D;--dark:#024D50;
+  --paper:#FAFCFB;--ink:#173D3F;--muted:#507274;--line:#D9E9E7;--shadow:0 20px 64px rgba(2,77,80,.08)
+}
+*,*:before,*:after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:136px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;letter-spacing:.012em;line-height:1.85}
+h1,h2,h3,p{margin-top:0} a{color:inherit} button{font:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.shell{width:min(1180px,calc(100% - 64px));margin:0 auto}
+.skip{position:absolute;left:12px;top:12px;transform:translateY(-180%);padding:8px 15px;background:white;z-index:50}
+.skip:focus{transform:none}
+.site-head{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(250,252,251,.94);border-bottom:1px solid var(--line)}
+.head-inner{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:1.18rem;font-weight:800;line-height:1.3;text-decoration:none;white-space:nowrap;color:var(--dark)}
+.logo small{font-size:.66rem;margin-left:.55rem;color:var(--teal);text-transform:uppercase;letter-spacing:.13em;font-weight:700}
+.head-nav{display:flex;align-items:center;gap:3px}
+.head-nav a{border-radius:100px;padding:7px 10px;font-size:.79rem;color:var(--dark);font-weight:750;white-space:nowrap;text-decoration:none}
+.head-nav a:hover,.head-nav a[aria-current="location"]{background:#E1F8F1}
+.view-site,.part1{font-size:.77rem;border-radius:100px;text-decoration:none;padding:8px 12px;white-space:nowrap;font-weight:750}
+.view-site{border:1px solid var(--dark);color:white;background:var(--dark)}.view-site:hover{background:white;color:var(--dark)}
+.part1{border:1px solid var(--dark)}.part1:hover{color:white;background:var(--dark)}
+.head-links{display:flex;align-items:center;gap:6px}
+.hero-intro{padding:86px 0 78px;position:relative;overflow:hidden}
+.hero-intro:before{content:"";position:absolute;right:-230px;top:-300px;width:700px;height:700px;background:radial-gradient(circle,rgba(128,255,214,.30),transparent 72%);pointer-events:none}
+.eyebrow{font-size:.73rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);font-weight:800;margin-bottom:22px}
+h1{color:var(--dark);font-size:clamp(2.06rem,4.4vw,4.2rem);font-weight:850;line-height:1.36;letter-spacing:-.035em;margin-bottom:27px;max-width:1030px}
+.accent{background:linear-gradient(transparent 72%,rgba(128,255,214,.73) 72%)}
+.hero-sub{font-size:1.05rem;font-weight:760;color:var(--deep);margin-bottom:23px}
+.intro-copy{font-size:1rem;line-height:1.96;color:var(--muted);max-width:890px}
+.intro-copy p{margin:0 0 13px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.tag{border:1px solid #A2D9D3;border-radius:100px;color:var(--deep);background:white;font-size:.72rem;font-weight:800;padding:7px 13px}
+.contents{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:white}
+.contents-inner{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 0}
+.contents-label{font-size:.75rem;font-weight:850;letter-spacing:.12em;color:var(--teal);margin-right:8px}
+.contents a{padding:7px 11px;font-size:.79rem;font-weight:750;text-decoration:none;border-radius:8px;white-space:nowrap}
+.contents a:hover{background:#EAF9F4}
+.contents em{font-style:normal;color:var(--teal);margin-right:4px}
+.story{padding:98px 0 103px;border-bottom:1px solid var(--line)}
+.section-head{display:grid;grid-template-columns:78px 1fr;gap:17px;margin-bottom:32px;align-items:start}
+.num{color:var(--teal);font-size:3.2rem;font-weight:800;letter-spacing:-.06em;line-height:1}
+.overline{text-transform:uppercase;font-size:.72rem;font-weight:850;letter-spacing:.15em;color:var(--teal);margin:0 0 7px}
+h2{color:var(--dark);font-size:clamp(1.55rem,2.55vw,2.35rem);letter-spacing:-.035em;line-height:1.43;margin:0}
+.copy{font-size:.95rem;line-height:2.02;max-width:1000px;margin-bottom:32px}
+.copy p{margin:0 0 1em}.copy p:last-child{margin-bottom:0}
+.group-label{display:flex;align-items:center;gap:11px;font-size:.87rem;font-weight:850;color:var(--deep);margin:30px 0 16px}
+.group-label:after{content:"";height:1px;background:#BDDCD4;flex:1}
+.gallery{display:grid;gap:18px}
+.gallery.triple{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery.double{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery.news-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.secondary-stack{display:grid;gap:18px;align-content:start}
+.screen-card{min-width:0}
+.screen-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:9px}
+.screen-head span:first-child{font-size:.82rem;font-weight:850;color:var(--deep)}
+.screen-type{font-size:.68rem;color:var(--muted);font-weight:700}
+.shot{background:#EAF6F2;border:1px solid #D4E7E1;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.shot button{width:100%;display:block;border:0;padding:0;cursor:zoom-in;position:relative;background:transparent}
+.shot img{display:block;width:100%;height:auto}
+.gallery.triple .shot img,.gallery.double .shot img{aspect-ratio:1.55/1;object-fit:cover;object-position:top}
+.gallery.news-grid>.screen-card .shot img{aspect-ratio:1/1;object-fit:cover;object-position:top}
+.gallery.news-grid .secondary-stack .shot img{aspect-ratio:1.8/1;object-fit:cover;object-position:top}
+.zoom-sign{position:absolute;bottom:11px;right:12px;background:rgba(2,77,80,.90);color:white;font-size:.73rem;font-weight:760;border-radius:50px;padding:4px 11px}
+figcaption{font-size:calc(.77rem + 1px);font-weight:700;color:var(--muted);line-height:1.65;margin-top:10px}
+.flow-marker{display:flex;gap:15px;align-items:center;justify-content:center;padding:30px 0 14px;color:var(--deep);font-size:.85rem;font-weight:800}
+.flow-marker .line{height:1px;flex:1;background:#AFD7CB;max-width:180px}
+.flow-marker .arrow{background:#E4F9F0;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;color:#008B6A;font-size:1.2rem}
+.snapshot-caption{font-size:.77rem;color:var(--muted);margin-top:12px}
+.status-divider{height:1px;background:var(--line);margin:25px 0}
+.note{margin-top:22px;border-left:3px solid var(--teal);background:#ECF8F3;border-radius:0 12px 12px 0;padding:13px 17px;color:var(--deep);font-size:.8rem;line-height:1.85}
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:30px 0 27px}
+.process-card{border:1px solid #C6E4DC;border-radius:13px;background:white;padding:22px 18px}
+.process-card .index{color:var(--teal);font-size:.73rem;letter-spacing:.12em;font-weight:850}
+.process-card strong{display:block;color:var(--dark);line-height:1.5;margin:10px 0}
+.process-card .actor{display:inline-block;border-radius:50px;background:#E5F8F0;padding:4px 12px;font-size:.73rem;font-weight:850;color:var(--deep)}
+.tech{font-size:.83rem;color:var(--muted);margin:12px 0 0}
+.next-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+.next-links a{display:inline-flex;padding:11px 22px;text-decoration:none;font-weight:800;font-size:.84rem;border-radius:100px;background:var(--dark);color:#fff}
+.next-links a.secondary{border:1px solid var(--dark);background:white;color:var(--dark)}
+.footer{background:var(--dark);color:#DDF5EE;padding:40px 0 34px;margin-top:25px}
+.footrow{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.footrow strong{color:white;font-size:1.06rem}.footrow span{font-size:.8rem}
+.footer a{text-decoration:underline;text-underline-offset:3px}
+.modal[hidden]{display:none}.modal{position:fixed;inset:0;z-index:100;background:rgba(0,29,31,.9);display:grid;place-items:center;padding:56px 30px 28px}
+.modal img{max-width:95vw;max-height:84vh;object-fit:contain;background:white;box-shadow:0 30px 100px #001F1E80}
+.modal-close{position:fixed;top:14px;right:16px;border:0;background:white;border-radius:100px;padding:8px 18px;color:var(--dark);font-weight:800;cursor:pointer}
+@media(max-width:1130px) and (min-width:701px){
+ .head-inner{flex-wrap:wrap;padding:10px 0}
+ .head-nav{order:3;width:100%;justify-content:center}
+ .head-links{margin-left:auto}
+}
+@media(max-width:1000px){
+ .head-links .view-site{display:none}
+ .gallery.triple{gap:12px}
+ .gallery.double{gap:14px}
+ .gallery.news-grid{grid-template-columns:1fr}
+ .gallery.news-grid>.screen-card .shot img{aspect-ratio:1.7/1}
+ .secondary-stack{grid-template-columns:1fr 1fr}
+ .secondary-stack .shot img{aspect-ratio:1.4/1!important}
+}
+@media(max-width:700px){
+ html{scroll-padding-top:125px}
+ .shell{width:min(100% - 36px,1180px)}
+ .head-inner{min-height:65px;flex-wrap:wrap;padding:9px 0;gap:5px}
+ .logo{font-size:.98rem}.logo small{display:none}
+ .head-nav{order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:3px}
+ .head-nav a{font-size:.71rem;padding:6px 9px}
+ .head-links .part1{font-size:.67rem;padding:5px 9px}
+ .hero-intro{padding:56px 0}.hero-sub{font-size:.94rem}
+ .intro-copy{font-size:.91rem}
+ .story{padding:70px 0 80px}
+ .section-head{grid-template-columns:47px 1fr;gap:10px}.num{font-size:2.35rem}h2{font-size:1.37rem}
+ .copy{font-size:.92rem;line-height:1.92}
+ .gallery.triple,.gallery.double,.gallery.news-grid,.secondary-stack{grid-template-columns:1fr}
+ .gallery.triple .shot img,.gallery.double .shot img,.gallery.news-grid>.screen-card .shot img,.gallery.news-grid .secondary-stack .shot img{aspect-ratio:1.6/1!important;object-position:top}
+ .process-grid{grid-template-columns:1fr 1fr}
+ .process-card{padding:15px 12px}
+ .process-card strong{font-size:.82rem}
+ .flow-marker{padding:20px 0 8px;font-size:.75rem}
+ .contents-inner{gap:6px}.contents-label{width:100%}.contents a{font-size:.69rem}
+ .modal{padding:60px 8px 30px}
+}
+@media(max-width:375px){.process-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.portfolio-home-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;border:1px solid var(--dark);border-radius:100px;background:var(--dark);color:#fff;font-size:.78rem;font-weight:750;line-height:1.35;text-decoration:none;white-space:nowrap}
+.portfolio-home-link:hover{background:var(--crystal);border-color:var(--crystal);color:#fff}
+.portfolio-home-link:focus-visible{outline:3px solid var(--crystal);outline-offset:3px}
+.footer-home-nav{display:flex;justify-content:center;margin:24px auto 0}
+.footer-home-nav .portfolio-home-link{min-width:220px;background:#fff;color:var(--dark);border-color:#fff}
+.footer-home-nav .portfolio-home-link:hover{background:var(--aquamarine);border-color:var(--aquamarine);color:var(--dark)}
+@media(max-width:700px){.head-links{flex-wrap:wrap;justify-content:flex-end}.head-links .portfolio-home-link{font-size:.7rem;padding:8px 10px}.footer-home-nav{margin-top:20px;padding-bottom:4px}.footer-home-nav .portfolio-home-link{width:min(100%,360px)}}</style>
+</head>
+<body>
+<a class="skip" href="#content">本文へ移動</a>
+<header class="site-head">
+<div class="shell head-inner">
+<a class="logo" href="#top" aria-label="Yuki Umezane Works 先頭へ">Yuki Umezane Works<small>Case Study 02</small></a>
+<nav class="head-nav" aria-label="ページ内ナビゲーション">
+<a href="#booking">01 Web予約</a><a href="#inquiry">02 お問い合わせ</a><a href="#news">03 お知らせ</a><a href="#delivery">制作体制</a>
+</nav>
+<div class="head-links"><a class="view-site" target="_blank" rel="noopener noreferrer" href="https://sato-clinic-demo.onrender.com/">完成サイトを見る ↗</a><a class="part1" href="../ui-design/index.html">第1部｜UI設計</a><a class="portfolio-home-link" href="../../../index.html">ポートフォリオTOPへ戻る</a></div>
+</div>
+</header>
+<div class="hero-intro" id="top"><div class="shell">
+<p class="eyebrow">YUKI UMEZANE WORKS / CASE STUDY 02</p>
+<h1>必要な業務を考え、<br><span class="accent">患者と医院をつなぐ仕組みに。</span></h1>
+<p class="hero-sub">佐藤クリニック｜業務機能・システム連動</p>
+<div class="intro-copy"><p>訓練校の制作課題では、患者向けWebサイトのリニューアルが基本要件でした。予約・お問い合わせ機能は追加提案を歓迎するWANT要件として位置づけられていました。</p><p>そこで、患者がWebサイトから予約やお問い合わせを行うだけでなく、その情報を医院側で確認・管理できる仕組みまで発展させました。</p></div>
+<div class="tags"><span class="tag">WANT要件の具体化</span><span class="tag">患者側・医院側の連動</span><span class="tag">業務機能の検討</span><span class="tag">AIを活用した実装</span><span class="tag">架空案件</span></div>
+</div></div>
+<div class="contents"><div class="shell contents-inner"><span class="contents-label">CONTENTS</span>
+<a href="#booking"><em>01</em> Web予約</a><a href="#inquiry"><em>02</em> お問い合わせ</a>
+<a href="#news"><em>03</em> お知らせ管理</a><a href="#delivery"><em>04</em> 制作体制</a>
+</div></div>
+<main id="content">
+<section class="story" id="booking" aria-labelledby="title-1"><div class="shell">
+<div class="section-head"><span class="num">01</span><div>
+      <p class="overline">WANT Requirement / Reservation</p><h2 id="title-1">Web予約 — 患者の予約操作を医院の管理業務へ</h2>
+    </div></div>
+<div class="copy"><p>患者が迷わず予約できることと、医院側が予約情報を管理できることの両方を意識して、必要な機能を検討しました。</p><p>患者側では、診療・予防接種・健康診断の予約種別を用意し、日時の選択、空き状況の確認、患者情報の入力へと段階的に進める構成としました。</p><p>一方、医院側では、予約一覧・詳細確認・検索・予約状況の管理に加え、予約枠の管理機能も設けました。</p><p>患者側で登録した予約情報が医院側の管理システムへ連動することを確認し、予約受付から管理までをつなぐ仕組みとして実装しました。</p></div>
+<div class="group-label">患者側｜段階的な予約フロー</div>
+<div class="gallery triple">
+<figure class="screen-card ">
+      <div class="screen-head"><span>01｜予約種別</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/booking-start.webp" data-alt="01｜予約種別のスクリーンショットを拡大表示">
+        <img src="assets/booking-start-thumb.webp" alt="01｜予約種別の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>診療・予防接種・健康診断から選択</figcaption>
+    </figure>
+<figure class="screen-card ">
+      <div class="screen-head"><span>02｜日時選択</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/booking-date.webp" data-alt="02｜日時選択のスクリーンショットを拡大表示">
+        <img src="assets/booking-date-thumb.webp" alt="02｜日時選択の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>カレンダーと時間帯で空き状況を確認</figcaption>
+    </figure>
+<figure class="screen-card ">
+      <div class="screen-head"><span>03｜患者情報入力</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/booking-information.webp" data-alt="03｜患者情報入力のスクリーンショットを拡大表示">
+        <img src="assets/booking-information-thumb.webp" alt="03｜患者情報入力の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>予約内容を確認しながら必要情報を入力</figcaption>
+    </figure>
+</div>
+<div class="flow-marker" aria-label="患者側から医院側へ情報が連動する"><span class="line"></span><span class="arrow">↓</span><span>予約情報が医院側へ連動</span><span class="line"></span></div>
+<div class="group-label">医院側｜受付した予約を管理</div>
+<div class="gallery double">
+<figure class="screen-card ">
+      <div class="screen-head"><span>予約一覧・状況管理</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/booking-list.webp" data-alt="予約一覧・状況管理のスクリーンショットを拡大表示">
+        <img src="assets/booking-list-thumb.webp" alt="予約一覧・状況管理の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>日付・種別・時間帯などから検索し、状況を確認</figcaption>
+    </figure>
+<figure class="screen-card ">
+      <div class="screen-head"><span>予約詳細・患者情報</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/booking-detail.webp" data-alt="予約詳細・患者情報のスクリーンショットを拡大表示">
+        <img src="assets/booking-detail-thumb.webp" alt="予約詳細・患者情報の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>予約内容と患者情報を一つの画面で確認</figcaption>
+    </figure>
+</div>
+<p class="snapshot-caption">画面はデモの操作例です。掲載した患者側画面と医院側詳細は、同一予約の前後を示すものではありません。</p>
+</div></section>
+
+<section class="story" id="inquiry" aria-labelledby="title-2"><div class="shell">
+<div class="section-head"><span class="num">02</span><div>
+      <p class="overline">Workflow / Inquiry</p><h2 id="title-2">お問い合わせ — 受付から対応・返信までを一つの仕組みに</h2>
+    </div></div>
+<div class="copy"><p>患者がWebサイトから送信したお問い合わせを、医院側で確認・管理できる仕組みを設計しました。</p><p>お問い合わせ一覧では、内容や種別による検索に加え、業務上の対応状況と返信状況を分けて管理できる構成としました。</p><p>また、受信した内容を確認しながら返信文を作成できる画面や、下書き・送信済みメッセージの管理機能も用意しました。</p><p>患者からの連絡を受け取るだけでなく、その後の確認・対応・返信までを一連の業務として扱うことを意識しました。</p></div>
+<div class="group-label">患者側から医院側へ</div>
+<div class="gallery double">
+<figure class="screen-card ">
+      <div class="screen-head"><span>患者側｜お問い合わせ入力</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/inquiry-form.webp" data-alt="患者側｜お問い合わせ入力のスクリーンショットを拡大表示">
+        <img src="assets/inquiry-form-thumb.webp" alt="患者側｜お問い合わせ入力の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>種別・件名・本文・連絡先を入力</figcaption>
+    </figure>
+<figure class="screen-card ">
+      <div class="screen-head"><span>医院側｜お問い合わせ管理</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/inquiry-list.webp" data-alt="医院側｜お問い合わせ管理のスクリーンショットを拡大表示">
+        <img src="assets/inquiry-list-thumb.webp" alt="医院側｜お問い合わせ管理の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>対応状況と返信状況を区別して一覧で把握</figcaption>
+    </figure>
+</div>
+<div class="flow-marker"><span class="line"></span><span class="arrow">↓</span><span>内容を確認し、返信へ</span><span class="line"></span></div>
+<div class="gallery double">
+<figure class="screen-card ">
+      <div class="screen-head"><span>医院側｜お問い合わせ詳細</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/inquiry-detail.webp" data-alt="医院側｜お問い合わせ詳細のスクリーンショットを拡大表示">
+        <img src="assets/inquiry-detail-thumb.webp" alt="医院側｜お問い合わせ詳細の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>元の内容と対応・返信状態を確認</figcaption>
+    </figure>
+<figure class="screen-card ">
+      <div class="screen-head"><span>医院側｜返信メッセージ作成</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/inquiry-reply.webp" data-alt="医院側｜返信メッセージ作成のスクリーンショットを拡大表示">
+        <img src="assets/inquiry-reply-thumb.webp" alt="医院側｜返信メッセージ作成の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>受信内容を参照しながら返信文を作成</figcaption>
+    </figure>
+</div>
+<div class="note">デモ環境の返信メールは、画面上の案内によるとローカル開発用Mailpitで確認する仕様で、外部には送信されません。</div>
+</div></section>
+
+<section class="story" id="news" aria-labelledby="title-3"><div class="shell">
+<div class="section-head"><span class="num">03</span><div>
+      <p class="overline">MUST Requirement / Information Management</p><h2 id="title-3">お知らせ管理 — 医院側で継続的に情報を更新できる仕組みに</h2>
+    </div></div>
+<div class="copy"><p>制作依頼書で必須とされたお知らせ更新機能については、患者に情報を届けるだけでなく、医院側が継続して更新できることを重視しました。</p><p>一覧画面では、件数や公開状況を確認しながら、検索・絞り込み・並び替えができる構成としました。</p><p>新規作成画面では、必須項目と任意項目を整理し、公開・非公開の設定や下書き保存に対応。編集画面では、登録済みのお知らせを更新できるようにしました。</p><p>情報を一度掲載して終わりにせず、医院側で必要なときに追加・修正・公開管理できる運用を目指しました。</p></div>
+<div class="group-label">医院側での継続的な情報更新</div>
+<div class="gallery news-grid">
+<figure class="screen-card ">
+      <div class="screen-head"><span>お知らせ一覧・公開状況</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/news-list.webp" data-alt="お知らせ一覧・公開状況のスクリーンショットを拡大表示">
+        <img src="assets/news-list-thumb.webp" alt="お知らせ一覧・公開状況の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>公開／非公開・カテゴリ・並び順を確認</figcaption>
+    </figure>
+<div class="secondary-stack">
+<figure class="screen-card ">
+      <div class="screen-head"><span>新規作成・下書き保存</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/news-new.webp" data-alt="新規作成・下書き保存のスクリーンショットを拡大表示">
+        <img src="assets/news-new-thumb.webp" alt="新規作成・下書き保存の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>入力項目と公開設定を整理</figcaption>
+    </figure>
+<figure class="screen-card ">
+      <div class="screen-head"><span>登録済みのお知らせを編集</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/news-edit.webp" data-alt="登録済みのお知らせを編集のスクリーンショットを拡大表示">
+        <img src="assets/news-edit-thumb.webp" alt="登録済みのお知らせを編集の実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>内容や公開状態を後から更新</figcaption>
+    </figure>
+</div>
+</div>
+</div></section>
+
+<section class="story" id="delivery" aria-labelledby="title-4"><div class="shell">
+<div class="section-head"><span class="num">04</span><div>
+      <p class="overline">Delivery / Responsibility</p><h2 id="title-4">制作体制｜機能を考え、AIを活用して具体化する</h2>
+    </div></div>
+<div class="process-grid" aria-label="制作の役割分担">
+<div class="process-card"><span class="index">01 / REQUIREMENTS</span><strong>業務機能の検討</strong><span class="actor">本人</span></div>
+<div class="process-card"><span class="index">02 / DESIGN</span><strong>管理画面のデザイン</strong><span class="actor">ChatGPT</span></div>
+<div class="process-card"><span class="index">03 / IMPLEMENTATION</span><strong>コード実装</strong><span class="actor">Codex</span></div>
+<div class="process-card"><span class="index">04 / REVIEW</span><strong>動作確認・修正判断</strong><span class="actor">本人</span></div>
+</div>
+<div class="copy"><p>必要な業務機能は自ら検討し、その要件をChatGPTに伝えて医院側の管理画面デザインを依頼しました。コード実装にはCodexを活用しました。</p><p>実装後は自ら確認・修正判断・追加指示を行い、患者側の予約・お問い合わせ情報が医院側の管理システムへ連動するところまで動作を確認しました。</p></div>
+<p class="tech">使用技術・環境：Figma、ChatGPT、Codex、Render、Aiven MySQL</p>
+<div class="group-label">医院側の管理機能を俯瞰する</div>
+<div style="max-width:870px"><figure class="screen-card ">
+      <div class="screen-head"><span>管理者トップ</span><span class="screen-type">画面</span></div>
+      <div class="shot"><button type="button" data-full="assets/admin-dashboard.webp" data-alt="管理者トップのスクリーンショットを拡大表示">
+        <img src="assets/admin-dashboard-thumb.webp" alt="管理者トップの実際の画面" loading="lazy" decoding="async"/>
+        <span class="zoom-sign" aria-hidden="true">＋ 拡大</span>
+      </button></div>
+      <figcaption>予約・お問い合わせ・お知らせの状況を一覧で確認できる管理者向け画面</figcaption>
+    </figure></div>
+<div class="next-links"><a href="https://sato-clinic-demo.onrender.com/" rel="noopener noreferrer" target="_blank">完成Webサイトを見る ↗</a><a href="../ui-design/index.html" class="secondary">第1部｜UI設計・デザインを見る</a></div>
+</div></section>
+
+</main>
+<footer class="footer"><div class="shell footrow">
+<div><strong>Yuki Umezane Works</strong><div><span>「現場の困った」を、仕組みで変える。</span></div></div>
+<span>本作品は訓練校の架空案件です。掲載画面にはデモ用データが含まれます。</span>
+</div><nav class="shell footer-home-nav" aria-label="メインサイトへの移動"><a class="portfolio-home-link" href="../../../index.html">ポートフォリオTOPへ戻る</a></nav></footer>
+<div id="lightbox" class="modal" aria-label="画面の拡大表示" aria-modal="true" role="dialog" hidden>
+<button type="button" class="modal-close">閉じる ×</button><img alt=""></div>
+<script>
+(()=> {
+ const box=document.getElementById('lightbox'),big=box.querySelector('img'),close=box.querySelector('.modal-close');let trigger=null;
+ document.querySelectorAll('[data-full]').forEach(b=>b.addEventListener('click',()=>{
+   trigger=b;big.src=b.dataset.full;big.alt=b.dataset.alt||'';box.hidden=false;document.body.style.overflow='hidden';close.focus();
+ }));
+ function hide(){box.hidden=true;document.body.style.overflow='';big.removeAttribute('src');if(trigger)trigger.focus();}
+ close.addEventListener('click',hide);
+ box.addEventListener('click',e=>{if(e.target===box)hide();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)hide();});
+ if('IntersectionObserver' in window){
+   const links=[...document.querySelectorAll('.head-nav a')];
+   const io=new IntersectionObserver(entries=>{
+     entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.removeAttribute('aria-current'));const l=links.find(a=>a.hash==='#'+e.target.id);if(l)l.setAttribute('aria-current','location');}});
+   },{rootMargin:'-24% 0px -64% 0px'});
+   document.querySelectorAll('main section.story').forEach(s=>io.observe(s));
+ }
+})();
+</script></body></html>

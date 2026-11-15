@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#024D50" name="theme-color"/>
+<meta content="佐藤医院Webサイト制作事例。依頼要件と素材制約を踏まえたFigmaのUI設計、Codexによる実装、その確認と判断を紹介します。" name="description"/>
+<title>佐藤医院｜制作実績 - Yuki Umezane Works</title>
+<style>
+    :root{--aquamarine:#80FFD6;--bright:#02F8C5;--cadet:#5F9F9F;--caribbean:#00CC9B;--teal:#009292;--crystal:#01637E;--deep:#035D5D;--dark:#024D50;--paper:#FAFCFB;--ink:#173D3F;--muted:#507274;--line:#D9E9E7;--shadow:0 20px 64px rgba(2,77,80,.08)}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:125px}
+    body{margin:0;color:var(--ink);background:var(--paper);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;line-height:1.85;letter-spacing:.012em}
+    a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+    .shell{width:min(1180px,calc(100% - 64px));margin:0 auto}
+    .skip{position:absolute;transform:translateY(-150%);left:12px;top:12px;background:#fff;padding:9px 14px;z-index:40}.skip:focus{transform:none}
+    .site-head{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(250,252,251,.94);border-bottom:1px solid var(--line)}
+    .head-inner{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{text-decoration:none;font-weight:800;letter-spacing:.01em;font-size:1.18rem;color:var(--dark)}
+    .logo span{font-size:.7rem;font-weight:600;letter-spacing:.14em;color:var(--teal);margin-left:.55em;text-transform:uppercase}
+    .head-nav{display:flex;gap:8px;align-items:center}.head-nav a{font-size:.83rem;text-decoration:none;padding:7px 11px;border-radius:100px;font-weight:700;color:var(--dark)}.head-nav a:hover,.head-nav a[aria-current="location"]{background:#E1F8F1}
+    .view-site{border:1px solid var(--dark);font-size:.79rem;font-weight:750;text-decoration:none;border-radius:100px;padding:8px 14px;white-space:nowrap}.view-site:hover{background:var(--dark);color:#fff}
+    .hero-intro{padding:89px 0 83px;position:relative;overflow:hidden}
+    .hero-intro:before{content:"";position:absolute;width:670px;height:670px;right:-220px;top:-310px;background:radial-gradient(circle,rgba(128,255,214,.32),transparent 70%);pointer-events:none}
+    .eyebrow{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);font-weight:800;margin:0 0 22px}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(2.1rem,4.6vw,4.55rem);line-height:1.35;letter-spacing:-.04em;max-width:930px;margin-bottom:22px;color:var(--dark);font-weight:850}
+    h1 .accent{background:linear-gradient(transparent 70%,rgba(128,255,214,.73) 70%)}
+    .intro-text{max-width:750px;color:var(--muted);font-size:1.06rem;line-height:1.9;margin-bottom:34px}
+    .tags{display:flex;flex-wrap:wrap;gap:9px}.tag{font-size:.75rem;border:1px solid #A2D9D3;background:#fff;padding:7px 14px;border-radius:100px;color:var(--deep);font-weight:750}
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:45px}
+    .info-card{border-top:2px solid var(--teal);padding:13px 4px;color:var(--ink)}.info-card small{display:block;color:var(--muted);text-transform:uppercase;font-size:.71rem;letter-spacing:.16em;font-weight:800;margin-bottom:6px}.info-card span{font-size:.91rem}
+    .contents{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}.contents-inner{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:14px 0}.contents-label{font-size:.75rem;font-weight:850;letter-spacing:.12em;color:var(--teal)}.contents a{font-size:.77rem;text-decoration:none;font-weight:800;padding:8px 10px;border-radius:9px}.contents a:hover{background:#EAF9F4}.contents a em{font-style:normal;color:var(--teal);margin-right:5px}
+    main section.story{padding:106px 0 114px;border-bottom:1px solid var(--line)}
+    section.story:last-child{border-bottom:0}
+    .section-head{display:grid;grid-template-columns:80px 1fr;gap:15px;align-items:start;margin-bottom:36px}
+    .section-head .num{font-size:3.2rem;line-height:1;color:var(--teal);font-weight:800;letter-spacing:-.07em}
+    .section-head .overline{font-size:.72rem;letter-spacing:.14em;color:var(--teal);font-weight:850;margin-bottom:7px;text-transform:uppercase}
+    h2{font-size:clamp(1.5rem,2.5vw,2.4rem);color:var(--dark);letter-spacing:-.035em;line-height:1.42;margin:0}
+    .split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:52px;align-items:start}
+    .split.reverse{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+    .copy{font-size:.96rem;line-height:2.05}.copy p{margin:0 0 1.18em}.copy p:last-child{margin-bottom:0}
+    figure{margin:0}.shot{background:#EAF6F2;border:1px solid #D4E7E1;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+    .shot img{display:block;width:100%;height:auto}
+    .shot button{display:block;border:0;padding:0;background:none;width:100%;cursor:zoom-in;position:relative;color:inherit}
+    .shot button:after{content:"＋ 拡大";position:absolute;right:13px;bottom:13px;background:rgba(2,77,80,.91);color:white;padding:5px 12px;border-radius:30px;font-weight:800;font-size:.69rem}
+    figcaption{color:var(--muted);font-size:calc(.78rem + 1px);font-weight:700;margin-top:11px}
+    .figurelabel{font-size:.72rem;font-weight:850;letter-spacing:.11em;color:var(--deep);margin-bottom:8px}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+    .gallery .shot{min-height:160px}.gallery .shot img{aspect-ratio:1.45;object-fit:cover;object-position:top}
+    #story-2 .gallery .shot img{aspect-ratio:auto;object-fit:contain}
+    .placeholder{min-height:300px;border:1.5px dashed #8BBDB5;background:linear-gradient(135deg,#E5F7F0,#F8FCFB);border-radius:20px;padding:25px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;color:var(--deep)}
+    .placeholder svg{width:35px;height:35px;opacity:.6}.placeholder strong{font-size:.9rem}.placeholder small{max-width:240px;font-size:.78rem;color:var(--muted)}
+    .evidence{margin:24px 0 0;padding:15px 17px;border-left:3px solid var(--caribbean);background:#EAF8F2;border-radius:0 10px 10px 0;font-size:.81rem;color:var(--deep)}
+    .stack{display:grid;gap:18px}.sticky-strip{border:1px solid var(--line);border-radius:16px;padding:17px;background:#fff}.sticky-strip .shot{box-shadow:none;border-radius:9px}
+    .scroll-note{display:flex;gap:10px;align-items:center;font-weight:750;font-size:.83rem;color:var(--deep);padding:6px 0}.scroll-note .rule{height:1px;background:#9AD5C9;flex:1}
+    .compare{display:grid;grid-template-columns:1fr 1fr;gap:22px}.compare .shot img{aspect-ratio:4/3;object-fit:cover;object-position:top}.compare .placeholder{height:350px}
+
+    /* Keep both entire hero screenshots visible in their comparison frames. */
+    #story-4 .compare .shot{background:#fff}
+    #story-4 .compare .shot img{width:100%;aspect-ratio:2.15/1;object-fit:contain;object-position:center;background:#fff}
+    .wide-callout{margin-top:34px;background:#E8F8F3;border-radius:17px;padding:23px 30px;color:var(--deep);font-size:.86rem}.wide-callout strong{display:block;margin-bottom:5px}
+    .footer{background:var(--dark);color:#DAF6F1;margin-top:55px;padding:42px 0 33px}.footrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.footrow strong{font-size:1.1rem;color:#fff}.footrow span{font-size:.82rem}.footrow a{color:#B5F9E3;text-decoration:underline;text-underline-offset:3px}
+    .modal[hidden]{display:none}.modal{position:fixed;inset:0;z-index:100;background:rgba(0,30,31,.88);display:grid;place-items:center;padding:66px 28px 40px}.modal img{max-width:92vw;max-height:83vh;object-fit:contain;background:#fff;box-shadow:0 30px 90px rgba(0,0,0,.25)}.modal-close{position:fixed;right:24px;top:18px;background:#fff;color:var(--dark);border:0;border-radius:100px;padding:10px 18px;cursor:pointer;font-size:.86rem;font-weight:800}
+    @media(max-width:1000px){.split,.split.reverse{grid-template-columns:1fr;gap:28px}.gallery{max-width:850px}.split>.copy{max-width:760px}.section-head{grid-template-columns:65px 1fr}main section.story{padding:75px 0}}
+    @media(max-width:700px){html{scroll-padding-top:125px}.shell{width:min(100% - 36px,1180px)}.head-inner{min-height:65px;flex-wrap:wrap;padding:9px 0}.logo{font-size:1rem}.logo span{display:none}.head-nav{order:3;overflow-x:auto;width:100%;gap:2px;scrollbar-width:none}.head-nav a{font-size:.7rem;padding:5px 8px;white-space:nowrap}.view-site{font-size:.7rem;padding:6px 10px}.hero-intro{padding:57px 0}.intro-text{font-size:.95rem}.info-grid{grid-template-columns:1fr;gap:4px;margin-top:26px}.info-card{border-top:1px solid var(--line);padding:12px 0}.section-head{grid-template-columns:52px 1fr;gap:8px}.section-head .num{font-size:2.4rem}h2{font-size:1.45rem}.copy{font-size:.92rem;line-height:1.92}.gallery,.compare{grid-template-columns:1fr}.compare .placeholder{height:250px}.contents-inner{gap:7px}.contents-label{width:100%}.contents a{font-size:.69rem}.placeholder{min-height:240px}.wide-callout{padding:18px}.footer{margin-top:24px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  
+    .figma-hero-slot img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid #D4E7E1;box-shadow:var(--shadow)}
+    .figma-hero-slot img[hidden]{display:none}
+    .figma-hero-slot .placeholder{min-height:230px}
+
+    #figma-hero-placeholder[hidden]{display:none}
+
+    #story-3 .route-demonstration{display:grid;gap:30px}
+    #story-3 .route-images{max-width:100%;display:grid;gap:12px}
+    #story-3 .sticky-strip{padding:18px 19px;border-radius:18px}
+    #story-3 .sticky-strip .shot img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+    #story-3 .route-copy{max-width:870px}
+    #story-3 .scroll-note{padding:0 24px}
+    @media(max-width:700px){#story-3 .sticky-strip{padding:11px;border-radius:13px}#story-3 .route-demonstration{gap:24px}#story-3 .scroll-note{padding:0 8px}}
+
+    /* Cross-navigation to Case Study 02: match the paired actions in Case Study 02. */
+    .head-links{display:flex;align-items:center;gap:7px}
+    .head-links .part2{display:inline-flex;align-items:center;justify-content:center;border-radius:100px;padding:8px 12px;background:var(--dark);color:#fff;font-weight:750;font-size:.77rem;white-space:nowrap;text-decoration:none}
+    .head-links .part2:hover{background:var(--crystal)}
+    .next-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+    .next-links a{display:inline-flex;align-items:center;border-radius:100px;padding:11px 22px;background:var(--dark);color:#fff;font-size:.84rem;font-weight:800;text-decoration:none}
+    .next-links a:hover{background:var(--crystal)}
+    .next-links a.secondary{border:1px solid var(--dark);background:#fff;color:var(--dark)}
+    .next-links a.secondary:hover{background:#EAF9F4}
+    @media(max-width:1100px) and (min-width:701px){.head-inner{flex-wrap:wrap;padding:10px 0}.head-nav{order:3;width:100%;justify-content:center}}
+    @media(max-width:700px){.head-links .view-site{display:none}.head-links .part2{font-size:.68rem;padding:6px 9px}.next-links a{font-size:.78rem;padding:10px 16px}}
+    @media(max-width:375px){html{scroll-padding-top:165px}}
+.portfolio-home-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;border:1px solid var(--dark);border-radius:100px;background:var(--dark);color:#fff;font-size:.78rem;font-weight:750;line-height:1.35;text-decoration:none;white-space:nowrap}
+.portfolio-home-link:hover{background:var(--crystal);border-color:var(--crystal);color:#fff}
+.portfolio-home-link:focus-visible{outline:3px solid var(--crystal);outline-offset:3px}
+.footer-home-nav{display:flex;justify-content:center;margin:24px auto 0}
+.footer-home-nav .portfolio-home-link{min-width:220px;background:#fff;color:var(--dark);border-color:#fff}
+.footer-home-nav .portfolio-home-link:hover{background:var(--aquamarine);border-color:var(--aquamarine);color:var(--dark)}
+@media(max-width:700px){.head-links{flex-wrap:wrap;justify-content:flex-end}.head-links .portfolio-home-link{font-size:.7rem;padding:8px 10px}.footer-home-nav{margin-top:20px;padding-bottom:4px}.footer-home-nav .portfolio-home-link{width:min(100%,360px)}}</style>
+</head>
+<body>
+<a class="skip" href="#content">本文へ移動</a>
+<header class="site-head">
+<div class="shell head-inner">
+<a aria-label="Yuki Umezane Works 作品紹介の先頭へ" class="logo" href="#top">Yuki Umezane Works<span>Case Study</span></a>
+<nav aria-label="ページ内ナビゲーション" class="head-nav">
+<a href="#story-1">01 理念</a><a href="#story-2">02 情報設計</a><a href="#story-3">03 導線</a><a href="#story-4">04 実装</a>
+</nav>
+<div class="head-links"><a class="view-site" href="https://sato-clinic-demo.onrender.com/" rel="noopener noreferrer" target="_blank">完成サイトを見る ↗</a><a class="part2" href="../business-system/index.html">第2部｜業務機能</a><a class="portfolio-home-link" href="../../../index.html">ポートフォリオTOPへ戻る</a></div>
+</div>
+</header>
+<div class="hero-intro" id="top">
+<div class="shell">
+<p class="eyebrow">YUKI UMEZANE WORKS / WEB DESIGN &amp; IMPLEMENTATION</p>
+<h1>依頼者の理念を、<br/><span class="accent">制約の中で形にする。</span></h1>
+<p class="intro-text">佐藤医院のWebサイト制作。訓練校の架空案件で提示された要件・支給素材を踏まえ、FigmaでUIを設計し、Codexによる実装を確認・評価しました。</p>
+<div class="tags"><span class="tag">Figma / UI設計</span><span class="tag">Codex / 実装支援</span><span class="tag">レスポンシブ</span><span class="tag">架空案件</span></div>
+<div aria-label="制作の役割分担" class="info-grid">
+<div class="info-card"><small>My Role / Design</small><span>構成・UI・ビジュアルの設計判断</span></div>
+<div class="info-card"><small>Implementation</small><span>Codexによるコード実装・調整</span></div>
+<div class="info-card"><small>Review</small><span>完成画面の確認・修正判断・採用</span></div>
+</div>
+</div>
+</div>
+<div aria-label="目次" class="contents"><div class="shell contents-inner"><span class="contents-label">CONTENTS</span><a href="#story-1"><em>01</em> 理念</a><a href="#story-2"><em>02</em> 情報設計</a><a href="#story-3"><em>03</em> 導線</a><a href="#story-4"><em>04</em> 実装と確認</a></div></div>
+<main id="content">
+<section aria-labelledby="title-1" class="story" id="story-1"><div class="shell">
+<div class="section-head"><span class="num">01</span><div><p class="overline">Design Decision / Vision</p><h2 id="title-1">理念を視覚的に表現する</h2></div></div>
+<div class="split">
+<div class="stack">
+<figure><p class="figurelabel">完成Webサイト｜ファーストビュー</p><div class="shot"><button data-alt="完成サイトのファーストビュー。左側に地域に根ざした医療のコピー、右側に医師と親子の写真を配置" data-full="assets/hero-live-desktop.png" type="button"><img alt="完成サイトのファーストビュー。左側に地域に根ざした医療のコピー、右側に医師と親子の写真を配置" decoding="async" loading="eager" src="assets/hero-live-desktop.png"/></button></div><figcaption>理念を表すメッセージと写真を左右に配置した、完成サイトのヒーロー。</figcaption></figure>
+</div>
+<div class="copy"><p>依頼者が掲げる「地域に根ざした医療」を、医院の理念であり、地域への約束を表す最も重要なメッセージと捉え、ファーストビューの中心に据えました。</p><p>支給素材の中から、医師と家族が和やかに接する写真を選定。写真にキャッチコピーを重ねる構成も試しましたが、人物の構図との両立が難しかったため、コピーを左、写真を右に配置する構成を採用しました。</p><p>理念を伝えるメッセージと、それを体現する写真の双方を大きく見せることを重視しました。</p></div>
+</div>
+</div></section>
+<section aria-labelledby="title-2" class="story" id="story-2"><div class="shell">
+<div class="section-head"><span class="num">02</span><div><p class="overline">Design Decision / Information</p><h2 id="title-2">情報の分かりやすさとデザインを両立する</h2></div></div>
+<div class="split reverse">
+<div class="copy"><p>サイト全体では、情報をまとまりごとに整理できるカード形式を採用しました。利用者が情報を把握しやすく、画面幅の変化にも対応しやすい構成を意識しています。</p><p>角丸によって柔らかさと親しみやすさを表現し、医院のロゴの緑を基調とした淡いペールグリーンを採用。半透明のカードや光のきらめきを感じさせる背景を組み合わせ、清潔感・透明感と、過度に高級にならない上品さを目指しました。</p><p>また、知性と信頼感を感じさせる明朝系フォントを選び、やや太めの書体で読みやすさにも配慮しました。</p></div>
+<div class="gallery">
+<figure><p class="figurelabel">診療時間カード</p><div class="shot"><button data-alt="診療時間カード" data-full="assets/hours-live-updated.png"><img alt="淡いグリーンで角丸の診療時間カード" decoding="async" height="484" loading="lazy" src="assets/hours-live-updated.png" width="739"/></button></div><figcaption>情報のまとまりを一枚のカードに。</figcaption></figure>
+<figure><p class="figurelabel">診療内容カード</p><div class="shot"><button data-alt="診療内容カード" data-full="assets/services-card-grid.png"><img alt="淡いグリーンで角丸の診療内容カード。2列2行で複数の診療メニューを共通デザインで表示している" decoding="async" height="371" loading="lazy" src="assets/services-card-grid.png" width="371"/></button></div><figcaption>異なる種類の情報にも共通デザインを採用。</figcaption></figure>
+</div>
+</div>
+</div></section>
+<section aria-labelledby="title-3" class="story" id="story-3"><div class="shell">
+<div class="section-head"><span class="num">03</span><div><p class="overline">Design Decision / User Journey</p><h2 id="title-3">必要なときに行動できる導線を設計する</h2></div></div>
+<div class="route-demonstration">
+<div class="route-images">
+<figure class="sticky-strip"><p class="figurelabel">01｜ページ上部</p><div class="shot"><button data-alt="完成サイトのページ上部。ロゴ・ナビゲーション・電話番号・メール問い合わせ・Web予約が並ぶ固定ヘッダー" data-full="assets/header-page-top.png" type="button"><img alt="ページ上部の実サイト。ロゴ、ナビゲーション、電話番号、メール問い合わせ、Web予約ボタンが表示されている" decoding="async" height="165" loading="lazy" src="assets/header-page-top.png" width="1366"/></button></div><figcaption>ページ上部｜ヘッダーから診療情報・予約へアクセスできる。</figcaption></figure>
+<div aria-hidden="true" class="scroll-note"><span>ページをスクロール</span><div class="rule"></div><span>↓</span></div>
+<figure class="sticky-strip"><p class="figurelabel">02｜スクロール後</p><div class="shot"><button data-alt="スクロール後も上部に留まるヘッダー。背後には診療時間カードが見える" data-full="assets/header-after-scroll.png" type="button"><img alt="ページを診療時間カードまでスクロールした状態。ロゴ、ナビゲーション、電話番号、メール問い合わせ、Web予約ボタンは引き続き上部に固定されている" decoding="async" height="185" loading="lazy" src="assets/header-after-scroll.png" width="1366"/></button></div><figcaption>スクロール後｜診療時間カードが見える位置でも、ヘッダーは上部に固定される。</figcaption></figure>
+</div>
+<div class="copy route-copy"><p>ヘッダーはスクロールしても上部に固定し、どの位置からでも必要な情報にアクセスできる構成としました。</p><p>特に、電話番号と予約への入口を常時表示することで、患者が診療内容などを確認し、納得したタイミングで問い合わせや予約に進める導線を意識しました。</p></div>
+</div>
+</div></section>
+<section aria-labelledby="title-4" class="story" id="story-4"><div class="shell">
+<div class="section-head"><span class="num">04</span><div><p class="overline">Implementation / Review</p><h2 id="title-4">設計意図を維持しながら実装する</h2></div></div>
+<div class="compare">
+<figure><p class="figurelabel">Figma設計｜ヒーロー（PC版）</p><div class="shot"><button data-alt="Figma設計のヒーロー。左側に理念のコピー、右側に医師と家族の写真" data-full="assets/figma-hero.png" type="button"><img alt="Figmaで設計したヒーロー。左側にキャッチコピー、右側に医師と家族の写真" decoding="async" loading="lazy" src="assets/figma-hero.png"/></button></div><figcaption>自らFigmaで設計したPC版のヒーロー。</figcaption></figure>
+<figure><p class="figurelabel">完成Webサイト｜ヒーロー（PC版）</p><div class="shot"><button data-alt="完成Webサイトのヒーロー。左側に理念のコピー、右側に医師と家族の写真" data-full="assets/hero-live-desktop.png" type="button"><img alt="Codexで実装された完成Webサイトのヒーロー。キャッチコピーと写真を左右に配置" decoding="async" loading="lazy" src="assets/hero-live-desktop.png"/></button></div><figcaption>完成Webサイトでの表示。設計した構図を引き継いでいる。</figcaption></figure>
+</div>
+<div class="copy" style="max-width:850px;margin-top:30px"><p>Figmaではデスクトップ向けの画面設計を優先し、コード実装にはCodexを活用しました。</p><p>レスポンシブ対応の具体的な調整は主にCodexが担当し、実装後は自ら画面を確認。画面幅が変わっても、PC向けに設計したデザインの表現が崩れていないことを基準に、採用を判断しました。</p></div>
+<div class="next-links"><a href="../business-system/index.html">第2部｜業務機能・システム連動を見る</a><a href="https://sato-clinic-demo.onrender.com/" class="secondary" rel="noopener noreferrer" target="_blank">完成Webサイトを見る ↗</a></div>
+</div></section>
+</main>
+<footer class="footer"><div class="shell footrow"><div><strong>Yuki Umezane Works</strong><div><span>「現場の困った」を、仕組みで変える。</span></div></div><span>本作品は訓練校の架空案件です。 <a href="https://sato-clinic-demo.onrender.com/" rel="noopener noreferrer" target="_blank">完成Webサイトを見る ↗</a></span></div><nav class="shell footer-home-nav" aria-label="メインサイトへの移動"><a class="portfolio-home-link" href="../../../index.html">ポートフォリオTOPへ戻る</a></nav></footer>
+<div aria-label="画像の拡大表示" aria-modal="true" class="modal" hidden="" id="lightbox" role="dialog"><button class="modal-close" type="button">閉じる ×</button><img alt="" src=""/></div>
+<script>
+    (() => {
+      const box=document.getElementById('lightbox');const big=box.querySelector('img');const close=box.querySelector('.modal-close');let back=null;
+      document.querySelectorAll('[data-full]').forEach(b=>b.addEventListener('click',()=>{back=b;big.src=b.dataset.full;big.alt=b.dataset.alt||'';box.hidden=false;document.body.style.overflow='hidden';close.focus();}));
+      function hide(){box.hidden=true;document.body.style.overflow='';big.removeAttribute('src');if(back)back.focus();}
+      close.addEventListener('click',hide);box.addEventListener('click',e=>{if(e.target===box)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)hide()});
+      if('IntersectionObserver' in window){const links=[...document.querySelectorAll('.head-nav a')];const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.removeAttribute('aria-current'));const l=links.find(a=>a.hash==='#'+e.target.id);if(l)l.setAttribute('aria-current','location');}})}, {rootMargin:'-24% 0px -64% 0px'});document.querySelectorAll('main section.story').forEach(s=>io.observe(s));}
+    })();
+  </script>
+</body>
+</html>
