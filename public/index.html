@@ -8,7 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-<header class="site-header" id="top"><div class="hero__bar"><a class="logo" href="#top">Yuki Umezane Works</a><nav class="nav" aria-label="メインナビゲーション"><a href="#top">Top</a><a href="#service">Strengths</a><a href="#works">Works</a><a href="#about">About</a><a class="nav__contact" href="#contact">Contact</a></nav></div></header>
+<header class="site-header" id="top"><div class="hero__bar"><a class="logo" href="#top">Yuki Umezane Works</a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="メニューを開く"><span></span><span></span><span></span></button><nav class="nav" id="primary-nav" aria-label="メインナビゲーション"><a href="#top">Top</a><a href="#service">Strengths</a><a href="#works">Works</a><a href="#about">About</a><a class="nav__contact" href="#contact">Contact</a></nav></div></header>
 <section class="hero" aria-label="Top"><div class="hero__copy"><h1>梅實 祐紀</h1><p class="hero__catch">現場の「困った」を、仕組みで変える。</p><div class="hero__lead-block"><p class="hero__lead">業務改善の実務経験と、IT・AIの実践力を活かして、現場と技術をつなぐ仕組みづくりに取り組んでいます。</p><a class="button hero__button" href="#works">制作実績を見る</a></div></div></section>
 <main>
 <section class="service section" id="service" aria-labelledby="service-title"><div class="section-heading"><h2 id="service-title">Strengths</h2><p>私ができること</p></div><div class="service-grid">
@@ -27,4 +27,31 @@
 <p>大切にしているのは、技術を導入すること自体ではなく、現場の課題を理解し、実際に使いやすく、継続して運用できる仕組みをつくること。</p>
 <p>これまで培ってきた業務改善・関係者調整の経験と、IT・AIを活用した実践力を組み合わせ、DX推進・業務改善の分野で貢献していきたいと考えています。</p></div></div></section>
 <section class="contact section" id="contact" aria-labelledby="contact-title"><div class="section-heading"><h2 id="contact-title">Contact</h2><p>お問い合わせ</p></div><p class="contact__copy">お仕事のご相談やお問い合わせは、メールにてお気軽にご連絡ください。</p><div class="contact__actions"><a class="button contact__button" href="mailto:umezaneyuki@gmail.com">メールを送る</a><a class="contact__email" href="mailto:umezaneyuki@gmail.com">umezaneyuki@gmail.com</a></div></section>
-</main><footer><span>© 2026 Yuki Umezane Works</span></footer></body></html>
+</main><footer><span>© 2026 Yuki Umezane Works</span></footer><script>
+(() => {
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  if (!toggle || !nav) return;
+  const closeMenu = () => {
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'メニューを開く');
+    nav.classList.remove('is-open');
+  };
+  toggle.addEventListener('click', () => {
+    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!isOpen));
+    toggle.setAttribute('aria-label', isOpen ? 'メニューを開く' : 'メニューを閉じる');
+    nav.classList.toggle('is-open', !isOpen);
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 767) closeMenu();
+  });
+})();
+</script></body></html>

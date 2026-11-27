@@ -139,17 +139,72 @@ figcaption{font-size:calc(.77rem + 1px);font-weight:700;color:var(--muted);line-
 .footer-home-nav{display:flex;justify-content:center;margin:24px auto 0}
 .footer-home-nav .portfolio-home-link{min-width:220px;background:#fff;color:var(--dark);border-color:#fff}
 .footer-home-nav .portfolio-home-link:hover{background:var(--aquamarine);border-color:var(--aquamarine);color:var(--dark)}
-@media(max-width:700px){.head-links{flex-wrap:wrap;justify-content:flex-end}.head-links .portfolio-home-link{font-size:.7rem;padding:8px 10px}.footer-home-nav{margin-top:20px;padding-bottom:4px}.footer-home-nav .portfolio-home-link{width:min(100%,360px)}}</style>
+@media(max-width:700px){.head-links{flex-wrap:wrap;justify-content:flex-end}.head-links .portfolio-home-link{font-size:.7rem;padding:8px 10px}.footer-home-nav{margin-top:20px;padding-bottom:4px}.footer-home-nav .portfolio-home-link{width:min(100%,360px)}}
+/* Responsive refinements */
+@media(max-width:700px){html{scroll-padding-top:112px}.site-head{position:sticky;top:0}.head-inner{align-items:center}.head-nav{max-width:100%;overscroll-behavior-x:contain}.head-links{max-width:100%;min-width:0}.shell{width:min(100% - 32px,1180px)}.next-links{align-items:stretch}.next-links a{justify-content:center;min-height:44px}.footer-home-nav .portfolio-home-link{min-height:44px}}
+@media(max-width:420px){.shell{width:calc(100% - 28px)}.head-links{gap:5px}.head-links .portfolio-home-link{max-width:100%;white-space:normal;text-align:center}.copy,.intro-copy{overflow-wrap:anywhere}.table-wrap{max-width:100%}}
+@media(max-width:700px){.head-nav{display:flex;flex-wrap:wrap;overflow:visible;white-space:normal;gap:2px}.head-nav a{white-space:nowrap}.copy,.intro-copy,.panel p,.feature p,.metric span,.data-table{font-size:1rem;line-height:1.75}.overline,.source-note,.screen-type{font-size:.8rem}.next-links{display:grid;grid-template-columns:1fr}.next-links a{width:100%;box-sizing:border-box}}/* RSP-FIX-06 mobile case-study navigation */
+.site-head .head-inner{position:relative}
+.site-head .head-menu{display:contents}
+.site-head .menu-current{display:none}
+.site-head .nav-toggle{display:none}
+@media(max-width:700px){
+ .site-head .head-inner{flex-wrap:nowrap;justify-content:space-between;min-height:65px}
+ .site-head .nav-toggle{display:inline-flex;flex:0 0 44px;width:44px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px;border:1px solid #2b7772;border-radius:10px;background:#e7f7f2;color:#123c3b;cursor:pointer}
+ .site-head .nav-toggle:focus-visible{outline:3px solid #64c7b6;outline-offset:2px}
+ .site-head .nav-toggle span{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;transition:transform .18s ease,opacity .18s ease}
+ .site-head .nav-toggle[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)}
+ .site-head .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+ .site-head .nav-toggle[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)}
+ .site-head .head-menu{display:none;position:absolute;z-index:1000;top:100%;left:50%;transform:translateX(-50%);width:100vw;box-sizing:border-box;padding:12px 16px 18px;background:#123c3b;color:#fff;box-shadow:0 12px 22px rgba(10,45,43,.22);max-height:calc(100dvh - 65px);overflow-y:auto}
+ .site-head .head-menu.is-open{display:flex;flex-direction:column;gap:10px}
+ .site-head .menu-current{display:block;margin:0;padding:4px 4px 9px;border-bottom:1px solid rgba(255,255,255,.25);font-size:.7rem;font-weight:800;letter-spacing:.1em;color:#b8e9df}
+ .site-head .head-nav{order:0;width:100%;display:flex;flex-direction:column;align-items:stretch;gap:3px;overflow:visible;max-width:none}
+ .site-head .head-nav a{display:flex;align-items:center;min-height:44px;box-sizing:border-box;padding:9px 12px;border-radius:8px;color:#fff;font-size:.9rem;white-space:normal}
+ .site-head .head-nav a:hover,.site-head .head-nav a[aria-current="location"]{background:#dff4ed;color:#123c3b}
+ .site-head .head-links{order:0;width:100%;display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0;max-width:none}
+ .site-head .head-links a{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;padding:9px 12px;border:1px solid rgba(255,255,255,.55);border-radius:8px;background:transparent;color:#fff;font-size:.85rem;white-space:normal;text-align:center}
+ .site-head .head-links .view-site{display:flex;background:#e7f7f2;border-color:#e7f7f2;color:#123c3b}
+ .site-head .head-links a:hover{background:#c7eee4;color:#123c3b}
+}
+
+/* RSP-FIX-10/11/12 admin demo navigation */
+.head-demo-form{display:flex;margin:0}
+.head-demo-form .view-site{cursor:pointer;font-family:inherit}
+.next-links>form{margin:0}
+@media(max-width:700px){
+ .head-demo-form{width:100%}
+ .head-demo-form .view-site{width:100%;justify-content:center;min-height:44px;box-sizing:border-box}
+ .next-links>form{width:100%}
+ .next-links>a,.next-links>form>button{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;box-sizing:border-box;border-radius:100px;font-size:.78rem;line-height:1.35;text-align:center;padding:10px 16px}
+}
+
+/* RSP-FIX-13 mobile pill controls */
+@media(max-width:700px){
+ .site-head .head-menu.is-open{gap:8px}
+ .site-head .head-nav,.site-head .head-links{gap:8px}
+ .site-head .head-nav a,.site-head .head-links a,.site-head .head-links button{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:100px;font-size:.78rem;line-height:1.35;text-align:center}
+ .site-head .head-links button{cursor:pointer}
+ .next-links{gap:12px}
+ .next-links>a,.next-links>form>button{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:100px;font-size:.78rem;line-height:1.35;text-align:center}
+ .next-links>form{width:100%;margin:0}
+}
+
+/* RSP-FIX-14: keep contents links separate from menu controls */
+@media(max-width:700px){
+ .contents .contents-inner a{display:flex;align-items:center;justify-content:flex-start;text-align:left;min-height:42px;box-sizing:border-box;padding:8px 9px;border-radius:8px;font-size:.75rem}
+}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#content">本文へ移動</a>
 <header class="site-head">
 <div class="shell head-inner">
-<a class="logo" href="#top" aria-label="Yuki Umezane Works 先頭へ">Yuki Umezane Works<small>Case Study 02</small></a>
-<nav class="head-nav" aria-label="ページ内ナビゲーション">
+<a class="logo" href="#top" aria-label="Yuki Umezane Works 先頭へ">Yuki Umezane Works<small>Case Study 02</small></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="case-nav-system" aria-label="Open menu"><span></span><span></span><span></span></button><div class="head-menu" id="case-nav-system"><p class="menu-current" aria-current="page">CASE STUDY 02 | BUSINESS SYSTEM</p><nav class="head-nav" aria-label="ページ内ナビゲーション">
 <a href="#booking">01 Web予約</a><a href="#inquiry">02 お問い合わせ</a><a href="#news">03 お知らせ</a><a href="#delivery">制作体制</a>
-</nav>
-<div class="head-links"><a class="view-site" target="_blank" rel="noopener noreferrer" href="https://sato-clinic-demo.onrender.com/">完成サイトを見る ↗</a><a class="part1" href="../ui-design/index.html">第1部｜UI設計</a><a class="portfolio-home-link" href="../../../index.html">ポートフォリオTOPへ戻る</a></div>
+</nav><div class="head-links"><form class="head-demo-form" action="https://sato-clinic-demo.onrender.com/api/admin/session" method="post" target="_blank" rel="noopener"><button type="submit" class="view-site">管理画面デモを閲覧する ↗</button></form><a class="part1" href="../ui-design/index.html">第1部｜UI設計</a><a class="portfolio-home-link" href="../../../index.html">ポートフォリオTOPへ戻る</a></div>
+</div>
 </div>
 </header>
 <div class="hero-intro" id="top"><div class="shell">
@@ -162,8 +217,7 @@ figcaption{font-size:calc(.77rem + 1px);font-weight:700;color:var(--muted);line-
 <div class="contents"><div class="shell contents-inner"><span class="contents-label">CONTENTS</span>
 <a href="#booking"><em>01</em> Web予約</a><a href="#inquiry"><em>02</em> お問い合わせ</a>
 <a href="#news"><em>03</em> お知らせ管理</a><a href="#delivery"><em>04</em> 制作体制</a>
-</div></div>
-<main id="content">
+</div></div><main id="content">
 <section class="story" id="booking" aria-labelledby="title-1"><div class="shell">
 <div class="section-head"><span class="num">01</span><div>
       <p class="overline">WANT Requirement / Reservation</p><h2 id="title-1">Web予約 — 患者の予約操作を医院の管理業務へ</h2>
@@ -322,7 +376,7 @@ figcaption{font-size:calc(.77rem + 1px);font-weight:700;color:var(--muted);line-
       </button></div>
       <figcaption>予約・お問い合わせ・お知らせの状況を一覧で確認できる管理者向け画面</figcaption>
     </figure></div>
-<div class="next-links"><a href="https://sato-clinic-demo.onrender.com/" rel="noopener noreferrer" target="_blank">完成Webサイトを見る ↗</a><form action="https://sato-clinic-demo.onrender.com/api/admin/session" method="post" target="_blank" rel="noopener"><button type="submit" class="portfolio-home-link">管理画面デモを閲覧する ↗</button></form><a href="../ui-design/index.html" class="secondary">第1部｜UI設計・デザインを見る</a></div>
+<div class="next-links"><form action="https://sato-clinic-demo.onrender.com/api/admin/session" method="post" target="_blank" rel="noopener"><button type="submit" class="portfolio-home-link">管理画面デモを閲覧する ↗</button></form><a class="secondary" href="https://sato-clinic-demo.onrender.com/" rel="noopener noreferrer" target="_blank">完成Webサイトを見る ↗</a><a href="../ui-design/index.html" class="secondary">第1部｜UI設計・デザインを見る</a></div>
 </div></section>
 
 </main>
@@ -350,4 +404,6 @@ figcaption{font-size:calc(.77rem + 1px);font-weight:700;color:var(--muted);line-
    document.querySelectorAll('main section.story').forEach(s=>io.observe(s));
  }
 })();
-</script></body></html>
+</script>
+<script>(()=>{const header=document.querySelector('.site-head'),button=header?.querySelector('.nav-toggle'),menu=header?.querySelector('.head-menu');if(!button||!menu)return;function close(restoreFocus=false){button.setAttribute('aria-expanded','false');menu.classList.remove('is-open');button.setAttribute('aria-label','Open menu');if(restoreFocus)button.focus()}button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));menu.classList.toggle('is-open',open);button.setAttribute('aria-label',open?'Close menu':'Open menu')});menu.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true')close(true)});document.addEventListener('click',e=>{if(button.getAttribute('aria-expanded')==='true'&&!header.contains(e.target))close()})})();</script>
+</body></html>
