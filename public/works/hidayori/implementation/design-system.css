@@ -1,0 +1,17 @@
+/* Reused design tokens and component values from public/works/hidayori/design/design.css. */
+:root{--ink:#173D3F;--deep:#024D50;--teal:#024D50;--accent:#009292;--mint:#E7F2EE;--paper:#FAFCFB;--line:#D3E5DE;--caption:#567273;--icon:#16817B}
+body{font-family:"Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);line-height:1.85;letter-spacing:.012em}
+.section-title{display:flex;gap:14px;align-items:center;margin-bottom:24px}
+.section-title>b{display:block;width:auto;height:auto;border-radius:0;background:none;color:#009292;font-size:1.65rem;font-weight:700;line-height:1.3}
+.section-title small,.eyebrow{color:#009292;font-size:.76rem;font-weight:800;letter-spacing:.13em}
+.section-title small{display:block;margin:0 0 2px}
+.section-title h1{margin:0;color:#024D50;font-size:1.55rem;font-weight:700;line-height:1.45}
+.panel-heading h2,.intro-panel .lead,.closing-heading h2{color:#024D50}
+.intro-panel .lead{font-size:clamp(1.18rem,2vw,1.48rem);line-height:1.55}
+.intro-panel>p:last-child,.risk-copy p{font-size:.96rem;line-height:1.9}
+.feature-card{padding:15px 16px;border:1px solid #D3E5DE;border-radius:10px;background:#fff;gap:0}
+.feature-card svg{width:30px;height:30px;flex:0 0 30px;fill:none;stroke:#16817B;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;margin:0 0 5px;color:#16817B}
+.feature-card h3{color:#024D50;font-size:.96rem;font-weight:700}
+.feature-card p{color:#567273;font-size:.87rem;line-height:1.65}
+.concept-card figcaption{color:#567273;font-size:.78rem}
+@media(max-width:420px){.section-title h1{font-size:1.3rem}}

@@ -1,0 +1,5 @@
+/* Keep sizing scoped to the integrated Part 03 page. */
+.part-implementation #part03-integrated,
+.part-implementation #part03-integrated * {
+  box-sizing: border-box;
+}

@@ -1,0 +1,292 @@
+#part03-integrated{--deep:#024D50;--teal:#009292;--ink:#173D3F;--mint:#E7F2EE;--line:#D3E5DE;max-width:1180px;margin:0 auto;padding:0 32px;color:var(--ink);font-family:"Noto Sans JP","Yu Gothic",Meiryo,sans-serif;line-height:1.85}#part03-integrated .integrated-header{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}#part03-integrated .brand-name{margin:0;color:var(--deep);font-size:15px;font-weight:700}#part03-integrated .brand-name span{display:block;color:var(--teal);font-size:10px}#part03-integrated .preview-label{font-size:10px;color:var(--teal);font-weight:700;letter-spacing:.12em}#part03-integrated .preview-label i,#part03-integrated .integrated-footer i{display:inline-block;width:5px;height:5px;margin:0 7px;border-radius:50%;background:var(--teal)}#part03-integrated .chapter-intro{padding:42px 0 20px;border-top:1px solid var(--line)}#part03-integrated .chapter-intro:first-of-type{border-top:0}#part03-integrated .chapter-kicker{margin:0 0 4px;color:var(--teal);font-size:.76rem;font-weight:800;letter-spacing:.13em}#part03-integrated .chapter-intro h1{margin:0;color:var(--deep);font-size:1.65rem;line-height:1.4}#part03-integrated .chapter-lead{margin:7px 0 0;color:var(--deep);font-size:clamp(1.18rem,2vw,1.48rem);font-weight:700;line-height:1.55}#part03-integrated .chapter-intro-copy{margin:9px 0 0;font-size:.96rem;line-height:1.9}#part03-integrated .module-c4s03,#part03-integrated .module-c4s04,#part03-integrated .module-c5,#part03-integrated .module-c6{min-width:0}#part03-integrated .module-c4s03 .preview,#part03-integrated .module-c4s04 .preview,#part03-integrated .module-c5 .preview,#part03-integrated .module-c6 .preview{width:100%;max-width:100%;padding-inline:0}#part03-integrated .module-c4s03 .chapter,#part03-integrated .module-c4s04 .chapter{padding-top:18px}#part03-integrated .new-section{margin:12px 0;padding:22px 24px;border-radius:12px}#part03-integrated .section01{background:#E7F2EE}#part03-integrated .section02{background:#fff;border:1px solid var(--line)}#part03-integrated .new-section .section-title{margin-bottom:18px}#part03-integrated .new-section .section-title h2{margin:0;color:var(--deep);font-size:1.35rem;line-height:1.45}#part03-integrated .new-section .section-title small{display:block;color:var(--teal);font-size:.76rem;font-weight:800;letter-spacing:.13em}#part03-integrated .new-section .section-title>b{color:var(--teal);font-size:1.65rem}#part03-integrated .collaboration-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:24px;align-items:start}#part03-integrated .collaboration-copy>h3,#part03-integrated .cycle-lead{margin:0 0 14px;color:var(--deep);font-size:1.25rem;line-height:1.55}#part03-integrated .person-role{padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:#fff}#part03-integrated .person-role h4,#part03-integrated .role-card h4{margin:0 0 8px;color:var(--deep);font-size:1rem}#part03-integrated .person-role ul,#part03-integrated .role-card ul{margin:0;padding-left:1.2em}#part03-integrated .role-diagram{min-width:0}#part03-integrated .role-card{padding:14px 16px;border:1px solid #D3E5DE;border-radius:10px}#part03-integrated .role-card.human{margin-bottom:12px;background:#fff;text-align:center}#part03-integrated .role-card.human p{margin:0}#part03-integrated .ai-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#part03-integrated .role-card.ai{background:#9AF4C7;color:#024D50}#part03-integrated .role-card.ai h4{color:#024D50}#part03-integrated .role-card li,#part03-integrated .person-role li{font-size:.9rem;line-height:1.8}#part03-integrated .new-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}#part03-integrated .new-feature-grid article{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:center}#part03-integrated .new-feature-grid h3{margin:0;color:var(--deep);font-size:.96rem}#part03-integrated .cycle-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:18px;align-items:center}#part03-integrated .section02 .work-cycle-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}#part03-integrated .section02 .work-cycle-list li{display:grid;grid-template-columns:30px 1fr;column-gap:8px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:9px;background:#9AF4C7}#part03-integrated .section02 .work-cycle-list li>b{grid-row:span 2;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#024D50;color:white}#part03-integrated .section02 .work-cycle-list li strong{font-size:.95rem;color:var(--deep)}#part03-integrated .section02 .work-cycle-list li span{font-size:.83rem}#part03-integrated .section02 .work-cycle-note{padding:16px;border-left:3px solid #009292;background:#F8FBF9}#part03-integrated .section02 .work-cycle-note h3{margin:0;color:var(--deep);font-size:1rem}#part03-integrated .section02 .work-cycle-note p{margin:6px 0 0;font-size:.9rem}#part03-integrated .instruction-standard{margin-top:18px;padding:18px;border-radius:10px;background:#F8FBF9}#part03-integrated .instruction-standard h3{margin:0 0 10px;color:var(--deep);font-size:1.02rem}#part03-integrated .instruction-standard ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0;counter-reset:instruction}#part03-integrated .instruction-standard li{counter-increment:instruction;display:flex;align-items:center;gap:8px;min-width:0;padding:9px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:.86rem;line-height:1.5}#part03-integrated .instruction-standard li:before{content:counter(instruction,decimal-leading-zero);flex:none;color:var(--teal);font-size:.78rem;font-weight:800}#part03-integrated .integrated-footer{display:flex;justify-content:space-between;gap:12px;padding:22px 0;margin-top:30px;border-top:1px solid var(--line);color:#567273;font-size:.72rem;letter-spacing:.1em}#part03-integrated .integrated-footer a{color:#024D50}@media(max-width:900px){#part03-integrated{padding-inline:22px}#part03-integrated .collaboration-layout{grid-template-columns:1fr}#part03-integrated .ai-role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#part03-integrated .cycle-layout{grid-template-columns:1fr}#part03-integrated .section02 .work-cycle-note{border-left:0;border-top:3px solid #009292}}@media(max-width:700px){#part03-integrated{padding-inline:15px}#part03-integrated .integrated-header{align-items:flex-start;flex-direction:column;gap:5px}#part03-integrated .chapter-intro{padding-top:30px}#part03-integrated .new-section{padding:17px 15px}#part03-integrated .ai-role-grid{grid-template-columns:1fr}#part03-integrated .section02 .work-cycle-list{grid-template-columns:repeat(2,minmax(0,1fr))}#part03-integrated .instruction-standard ol{grid-template-columns:repeat(2,minmax(0,1fr))}#part03-integrated .new-feature-grid{grid-template-columns:1fr}#part03-integrated .integrated-footer{flex-direction:column}}@media(max-width:360px){#part03-integrated .section02 .work-cycle-list{grid-template-columns:1fr}#part03-integrated .new-section .section-title h2{font-size:1.55rem}}#part03-integrated .role-card.human{position:relative;margin-bottom:26px}#part03-integrated .role-card.human:after{content:"";position:absolute;left:50%;bottom:-14px;height:14px;border-left:1px solid #86B5A8}#part03-integrated .ai-role-grid{position:relative}#part03-integrated .ai-role-grid:before{content:"";position:absolute;left:25%;right:25%;top:-13px;border-top:1px solid #86B5A8}#part03-integrated .ai-role-grid>.role-card:before{content:"";position:absolute;left:50%;top:-13px;height:13px;border-left:1px solid #86B5A8}#part03-integrated .ai-role-grid>.role-card{position:relative}/* IN-R01/02/06: integrated page styles, isolated from chapter content. */
+#part03-integrated .new-section .section-title h2{font-size:1.55rem;line-height:1.45}#part03-integrated .new-section .section-title small{font-size:.76rem}#part03-integrated .module-c4s03 .section-title h2,#part03-integrated .module-c4s04 .section-title h2,#part03-integrated .module-c5 .section-title h2,#part03-integrated .module-c6 .section-title h2{font-size:1.55rem;line-height:1.45}#part03-integrated .module-c4s03 .section-title>b,#part03-integrated .module-c4s04 .section-title>b,#part03-integrated .module-c5 .section-title>b,#part03-integrated .module-c6 .section-title>b{display:block;width:auto;height:auto;border-radius:0;background:none;font-size:1.65rem;line-height:1.3}#part03-integrated .module-c4s03 .section-title small,#part03-integrated .module-c4s04 .section-title small,#part03-integrated .module-c5 .section-title small,#part03-integrated .module-c6 .section-title small{font-size:.76rem;letter-spacing:.13em}
+#part03-integrated .new-section{padding:22px 24px;border-radius:12px}#part03-integrated .collaboration-layout{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:26px}#part03-integrated .collaboration-copy>h3,#part03-integrated .work-cycle-explanation h3{margin:0 0 12px;color:var(--deep);font-size:1.25rem;line-height:1.55}#part03-integrated .collaboration-copy>p,#part03-integrated .work-cycle-explanation p{margin:0;font-size:.96rem;line-height:1.85}#part03-integrated .role-diagram{min-width:0}#part03-integrated .role-card{padding:14px 16px;border:1px solid #D3E5DE;border-radius:10px}#part03-integrated .role-card.human{width:min(100%,340px);margin:0 auto;background:#024D50;color:#fff;text-align:center}#part03-integrated .role-card.human h4{color:#fff;font-size:1rem}#part03-integrated .role-card.human ul{margin:0;padding:0;list-style:none}#part03-integrated .role-card.human li{font-size:.9rem;line-height:1.6}#part03-integrated .role-links{display:block;width:100%;height:44px;overflow:visible}#part03-integrated .role-links marker path{fill:#009292}#part03-integrated .role-links>path{fill:none;stroke:#16817B;stroke-width:2}#part03-integrated .ai-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:12px}#part03-integrated .role-card.ai{min-width:0;background:#9AF4C7;color:#024D50}#part03-integrated .role-card.ai h4{margin:0;color:#024D50;font-size:1rem}#part03-integrated .role-card.ai .role-subtitle{margin:1px 0 8px;font-size:.87rem;font-weight:700}#part03-integrated .role-card.ai ul{margin:0;padding-left:1.15em}#part03-integrated .role-card.ai li{font-size:.87rem;line-height:1.65}#part03-integrated .new-feature-grid{align-items:stretch}#part03-integrated .new-feature-grid article{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;padding:14px 15px}#part03-integrated .new-feature-grid article>svg{width:27px;height:27px;flex:none;fill:none;stroke:#16817B;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}#part03-integrated .new-feature-grid h3{font-size:.96rem;line-height:1.5}#part03-integrated .new-feature-grid p{margin:0;color:#567273;font-size:.87rem;line-height:1.65;text-align:center}
+#part03-integrated .cycle-content{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.85fr);align-items:center;gap:22px}#part03-integrated .work-cycle-diagram{position:relative;width:100%;max-width:700px;height:auto;aspect-ratio:70/43;margin:0 auto}#part03-integrated .work-cycle-arrows{position:absolute;inset:0;width:100%;height:100%;overflow:visible}#part03-integrated .work-cycle-arrows marker path{fill:#009292}#part03-integrated .work-cycle-arrows>path{fill:none;stroke:#009292;stroke-width:2.5;stroke-linecap:round}#part03-integrated .work-cycle-center{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:142px;height:142px;transform:translate(-50%,-50%);border-radius:50%;background:#024D50;color:#fff;font-size:1rem;font-weight:700;line-height:1.55;text-align:center}#part03-integrated .work-cycle-list{position:static;display:block;margin:0;padding:0;list-style:none}#part03-integrated .work-cycle-list li{position:absolute;display:flex;width:27.15%;min-height:19.07%;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:11px 13px;border:1px solid #D3E5DE;border-radius:10px;background:#9AF4C7;color:#024D50;text-align:center}#part03-integrated .work-cycle-list li:nth-child(1){top:0;left:50%;transform:translateX(-50%)}#part03-integrated .work-cycle-list li:nth-child(2){top:25.58%;right:0}#part03-integrated .work-cycle-list li:nth-child(3){right:0;bottom:24.42%}#part03-integrated .work-cycle-list li:nth-child(4){bottom:0;left:50%;transform:translateX(-50%)}#part03-integrated .work-cycle-list li:nth-child(5){bottom:24.42%;left:0}#part03-integrated .work-cycle-list li:nth-child(6){top:25.58%;left:0}#part03-integrated .work-cycle-list li>b{color:#16817B;font-size:.78rem}#part03-integrated .work-cycle-list li strong{color:#024D50;font-size:.96rem;line-height:1.4}#part03-integrated .work-cycle-list li span{font-size:.87rem;line-height:1.45}#part03-integrated .work-cycle-explanation h3{font-size:1.2rem}#part03-integrated .work-cycle-explanation .work-cycle-return{margin-top:10px;padding:11px 13px;border-left:3px solid #009292;background:#F5FAF7;font-size:.9rem}#part03-integrated .instruction-standard{margin-top:20px;padding:18px;border:1px solid #D3E5DE;border-radius:10px;background:#fff}#part03-integrated .instruction-standard h3{margin:0 0 12px;color:#024D50;font-size:1rem}#part03-integrated .instruction-standard ol{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}#part03-integrated .instruction-standard li{min-height:76px;padding:12px;border-color:#D3E5DE;border-radius:10px;background:#E7F2EE;font-size:.9rem;line-height:1.55}#part03-integrated .instruction-standard li:before{font-size:.8rem}
+#part03-integrated .module-c4s03 .preview,#part03-integrated .module-c4s04 .preview,#part03-integrated .module-c5 .preview,#part03-integrated .module-c6 .preview{padding:0}#part03-integrated .module-c4s03 .chapter{margin:12px 0 20px;padding:21px 22px 24px;border-radius:12px}#part03-integrated .module-c4s03 .section-heading{margin:0 0 18px}#part03-integrated .module-c4s03 .section-title{gap:14px;margin:0 0 20px}#part03-integrated .module-c4s03 .content-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}#part03-integrated .module-c4s03 .management-card,#part03-integrated .module-c4s03 .sharing-card{margin-top:13px;padding:12px;border-radius:10px;box-shadow:none}#part03-integrated .module-c4s03 .management-map{position:relative;display:block;width:min(100%,520px);height:auto;min-height:0;max-height:none;aspect-ratio:500/480;grid-template-rows:none;margin:0 auto;padding:0}#part03-integrated .module-c4s03 .management-core{width:min(100%,112px)}#part03-integrated .module-c4s03 .management-map .management-node{position:absolute;width:128px;height:104px;min-height:104px;max-width:none;padding:9px 7px;border-radius:10px;background:#9AF4C7;color:#024D50;transform:translate(-50%,-50%)}#part03-integrated .module-c4s03 .management-node strong{font-size:14px;color:#024D50}#part03-integrated .module-c4s03 .management-node small{font-size:12px;color:#173D3F}#part03-integrated .module-c4s03 .management-card figcaption{margin-top:5px;font-size:.76rem}#part03-integrated .module-c4s03 .sharing-card .flow-grid{align-items:stretch;gap:10px}#part03-integrated .module-c4s03 .source-box,#part03-integrated .module-c4s03 .reference-box{min-height:0;padding:13px 12px;border-radius:10px}#part03-integrated .module-c4s03 .feature-grid{gap:10px}#part03-integrated .module-c4s03 .feature-card{min-height:0;height:auto;padding:13px 11px;border-radius:10px}#part03-integrated .module-c4s03 .feature-card h3{font-size:.96rem}#part03-integrated .module-c4s03 .feature-card p{font-size:.87rem}
+@media(max-width:980px){#part03-integrated .collaboration-layout{grid-template-columns:1fr}#part03-integrated .role-diagram{width:100%;max-width:760px;margin:0 auto}#part03-integrated .cycle-content{grid-template-columns:1fr}#part03-integrated .work-cycle-diagram{width:min(100%,700px)}#part03-integrated .work-cycle-explanation{max-width:760px}#part03-integrated .module-c4s03 .content-grid{grid-template-columns:1fr}}
+@media(max-width:700px){#part03-integrated .new-section{padding:18px 15px}#part03-integrated .ai-role-grid{grid-template-columns:1fr}#part03-integrated .new-feature-grid{grid-template-columns:1fr}#part03-integrated .new-feature-grid article{display:grid;grid-template-columns:34px minmax(0,1fr);grid-template-rows:auto auto;justify-items:start;align-items:center;text-align:left}#part03-integrated .new-feature-grid article>svg{grid-row:1/3}#part03-integrated .new-feature-grid p{text-align:left}#part03-integrated .work-cycle-diagram{height:auto;padding:0}#part03-integrated .work-cycle-arrows{display:none}#part03-integrated .work-cycle-center{position:static;width:100%;height:auto;min-height:52px;margin-bottom:12px;transform:none;border-radius:10px}#part03-integrated .work-cycle-list{display:flex;flex-direction:column;gap:0}#part03-integrated .work-cycle-list li{position:relative;inset:auto;width:100%;min-height:66px;transform:none!important}#part03-integrated .work-cycle-list li+li:before{content:"↓";position:absolute;top:-17px;left:50%;transform:translateX(-50%);color:#009292;font-size:17px;line-height:1}#part03-integrated .work-cycle-explanation{max-width:none}#part03-integrated .instruction-standard ol{grid-template-columns:repeat(2,minmax(0,1fr))}#part03-integrated .module-c4s03 .chapter{padding:17px 14px 20px}#part03-integrated .module-c4s03 .feature-grid{grid-template-columns:1fr}}
+@media(max-width:360px){#part03-integrated .instruction-standard ol{grid-template-columns:1fr}#part03-integrated .work-cycle-list li{min-height:62px}}
+
+/* v0.3 IN-R08: compact only Chapter 04 section 02 cards */
+#part03-integrated .section02 .instruction-standard li{min-height:0;padding:10px 12px}
+#part03-integrated .section02 .new-feature-grid article{gap:4px;padding:11px 13px}
+
+/* v0.4 IN-R07: align diagram and list visibility at 700px */
+@media(min-width:701px){#part03-integrated .module-c4s03 .management-map{display:block}#part03-integrated .module-c4s03 .management-mobile{display:none}}
+@media(max-width:700px){#part03-integrated .module-c4s03 .management-map{display:none}#part03-integrated .module-c4s03 .management-mobile{display:block}#part03-integrated .module-c4s03 .management-mobile>.management-core{position:relative;inset:auto;transform:none;width:96px;height:auto;margin:2px auto 15px;aspect-ratio:1}#part03-integrated .module-c4s03 .mobile-node-list{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#part03-integrated .module-c4s03 .mobile-node-list .management-node{position:relative;inset:auto;transform:none;width:100%;max-width:none;height:auto;min-height:0;margin:0;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;padding:9px;text-align:left}#part03-integrated .module-c4s03 .mobile-node-list .management-node svg{flex:none;width:23px;height:23px;margin:0}#part03-integrated .module-c4s03 .mobile-node-list .management-node strong{font-size:13px}#part03-integrated .module-c4s03 .mobile-node-list .management-node small{font-size:11px;white-space:normal;overflow-wrap:anywhere}}
+@media(max-width:350px){#part03-integrated .module-c4s03 .mobile-node-list{grid-template-columns:minmax(0,1fr)}}
+
+/* v0.5: compact Chapter 04 section 03 diagram, preserving card size */
+@media(min-width:701px){#part03-integrated .module-c4s03 .management-map{width:min(100%,490px)}#part03-integrated .module-c4s03 .management-map .connectors{transform:scale(.9);transform-origin:50% 50%}#part03-integrated .module-c4s03 .management-map .node-decision{left:50%;top:16.25%}#part03-integrated .module-c4s03 .management-map .node-progress{left:80.814%;top:39.571%}#part03-integrated .module-c4s03 .management-map .node-change{left:69.044%;top:77.304%}#part03-integrated .module-c4s03 .management-map .node-source{left:30.956%;top:77.304%}#part03-integrated .module-c4s03 .management-map .node-rules{left:19.186%;top:39.571%}}
+/* v0.6 IN-R10/R11: clean collaboration arrows and align the role cards */
+#part03-integrated .role-card.human{margin-bottom:0}
+#part03-integrated .section01 .role-card.human h4{margin:0}
+#part03-integrated .section01 .role-card.human ul{display:inline-block;margin:8px 0 0;padding-left:1.2em;list-style:disc;text-align:left}
+#part03-integrated .role-card.human:after,#part03-integrated .ai-role-grid:before,#part03-integrated .ai-role-grid>.role-card:before{display:none;content:none}
+#part03-integrated .ai-role-grid{position:relative;max-width:760px;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:12px}
+#part03-integrated .section01 .role-card.ai{box-sizing:border-box;display:flex;min-width:0;flex-direction:column;align-items:stretch;height:auto;padding:14px 16px}
+#part03-integrated .section01 .role-card.ai h4{box-sizing:border-box;display:flex;min-height:0;align-items:center;justify-content:center;margin:0;text-align:center}
+#part03-integrated .role-card.ai .role-subtitle{display:none}
+#part03-integrated .section01 .role-card.ai ul{align-self:center;width:max-content;max-width:100%;margin:8px 0 0;padding-left:1.15em;text-align:left}
+/* v0.6 IN-R12/R13: mint process cards and arrows in the gaps between cards */
+#part03-integrated .section02 .work-cycle-list li{background:#9AF4C7}
+@media(min-width:701px){#part03-integrated .work-cycle-arrows{display:block;overflow:visible;pointer-events:none}}
+@media(max-width:700px){#part03-integrated .work-cycle-arrows{display:none}#part03-integrated .ai-role-grid{grid-template-columns:1fr}#part03-integrated .role-links{display:none}#part03-integrated .ai-role-grid:before{display:block;content:"↓";position:absolute;left:50%;top:-24px;transform:translateX(-50%);color:#009292;font-size:18px;line-height:1}}
+/* v0.8 IN-R16: responsive collaboration diagram asset */
+#part03-integrated .section01 .role-diagram-image{display:block;width:100%;height:auto;max-width:100%;margin:0 auto}
+
+/* v0.9 IN-R17: responsive cycle diagram asset */
+#part03-integrated .section02 .work-cycle-diagram{aspect-ratio:auto}
+#part03-integrated .section02 .work-cycle-diagram-image{display:block;width:100%;height:auto;max-width:100%;margin:0 auto}
+
+/* v0.11 IN-R19: improve readability of primary explanatory copy */
+#part03-integrated .section01 .collaboration-copy > p,
+#part03-integrated .section02 .work-cycle-explanation > p:not(.work-cycle-return),
+#part03-integrated .module-c4s03 .management-column > p.intro,
+#part03-integrated .module-c4s03 .sharing-heading > p:last-child,
+#part03-integrated .module-c4s04 .intro-panel > p:last-child,
+#part03-integrated .module-c4s04 .risk-copy.risk-copy > p,
+#part03-integrated .module-c5 .idea-copy > p,
+#part03-integrated .module-c5 .case-card > p {
+  font-size: .96rem;
+  font-weight: 500;
+  color: #173D3F;
+  line-height: 1.9;
+}
+
+/* v0.11 IN-R20: align primary headlines with Chapter 06 */
+#part03-integrated .section01 .collaboration-copy > h3,
+#part03-integrated .section02 .work-cycle-explanation > h3,
+#part03-integrated .module-c4s03 .management-column > h2.lead,
+#part03-integrated .module-c4s04 .intro-panel > h2.lead,
+#part03-integrated .module-c4s04 .risk-heading.risk-heading > h2,
+#part03-integrated .module-c4s04 .closing-heading > h2,
+#part03-integrated .module-c5 .idea-copy > h3.lead,
+#part03-integrated .module-c5 h3.improvement-lead {
+  font-size: clamp(1.18rem, 2vw, 1.48rem);
+  font-weight: 700;
+  color: #024D50;
+  line-height: 1.55;
+}
+
+@media (max-width: 520px) {
+  #part03-integrated .section01 .collaboration-copy > h3,
+  #part03-integrated .section02 .work-cycle-explanation > h3,
+  #part03-integrated .module-c4s03 .management-column > h2.lead,
+  #part03-integrated .module-c4s04 .intro-panel > h2.lead,
+  #part03-integrated .module-c4s04 .risk-heading.risk-heading > h2,
+  #part03-integrated .module-c4s04 .closing-heading > h2,
+  #part03-integrated .module-c5 .idea-copy > h3.lead,
+  #part03-integrated .module-c5 h3.improvement-lead {
+    font-size: 1.18rem;
+  }
+}
+/* IN-R21: unify explanatory text color on the 18 designated cards */
+#part03-integrated .section01 .new-feature-grid > article > p,
+#part03-integrated .section02 .new-feature-grid > article > p,
+#part03-integrated .module-c4s03 .feature-grid > .feature-card > p,
+#part03-integrated .module-c4s04 .risk-cards > .feature-card > p,
+#part03-integrated .module-c4s04 .closing-cards > .feature-card > p,
+#part03-integrated .module-c5 .principle-list > .principle-card > div > p {
+  color: #173D3F;
+}
+
+/* IN-R22: mint background on the 9 designated cards */
+#part03-integrated .section02 .new-feature-grid > article,
+#part03-integrated .module-c4s04 .risk-cards > .feature-card,
+#part03-integrated .module-c4s04 .closing-cards > .feature-card {
+  background-color: #9AF4C7;
+}
+/* IN-R23: improve explanatory copy inside Chapter 4/5 cards only */
+#part03-integrated .section01 .new-feature-grid > article > p,
+#part03-integrated .section02 .new-feature-grid > article > p,
+#part03-integrated .module-c4s03 .feature-grid > .feature-card > p,
+#part03-integrated .module-c4s04 .goal-card > .goal-description,
+#part03-integrated .module-c4s04 .risk-cards > .feature-card > p,
+#part03-integrated .module-c4s04 .closing-cards > .feature-card > p,
+#part03-integrated .module-c5 .principle-list > .principle-card > div > p,
+#part03-integrated .module-c5 .verification-grid > .verify-card > p,
+#part03-integrated .module-c5 .case-card > p:not(.case-note) {
+  font-weight: 500;
+  color: #173D3F;
+  line-height: 1.8;
+}
+
+/* IN-R25: unify Chapter 4 section padding */
+#part03-integrated > .section01,
+#part03-integrated > .section02,
+#part03-integrated .module-c4s03 .chapter,
+#part03-integrated .module-c4s04 .chapter {
+  padding: 27px 25px 30px;
+}
+
+@media (max-width: 700px) {
+  #part03-integrated > .section01,
+  #part03-integrated > .section02,
+  #part03-integrated .module-c4s03 .chapter,
+  #part03-integrated .module-c4s04 .chapter {
+    padding: 22px 18px 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  #part03-integrated > .section01,
+  #part03-integrated > .section02,
+  #part03-integrated .module-c4s03 .chapter,
+  #part03-integrated .module-c4s04 .chapter {
+    padding: 18px 14px 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  #part03-integrated > .section01,
+  #part03-integrated > .section02,
+  #part03-integrated .module-c4s03 .chapter,
+  #part03-integrated .module-c4s04 .chapter {
+    padding-inline: 11px;
+  }
+}
+
+/* IN-R26: unify Chapter 4 section gaps */
+#part03-integrated > .section01 {
+  margin-bottom: 0;
+}
+
+#part03-integrated > .section02 {
+  margin-top: 24px;
+  margin-bottom: 0;
+}
+
+#part03-integrated > .module-c4s03,
+#part03-integrated > .module-c4s04 {
+  margin-top: 24px;
+}
+
+#part03-integrated .module-c4s03 .chapter {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+#part03-integrated .module-c4s04 .chapter {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  #part03-integrated > .section02,
+  #part03-integrated > .module-c4s03,
+  #part03-integrated > .module-c4s04 {
+    margin-top: 17px;
+  }
+}
+
+/* IN-R27: remove the Chapter 4 section 02 outer border */
+#part03-integrated > .section02 {
+  border: none;
+}
+
+/* IN-R28: unify Chapter 4 section 03 background and radius */
+#part03-integrated > .module-c4s03 {
+  background: transparent;
+}
+
+#part03-integrated .module-c4s03 .chapter {
+  background-color: #E7F2EE;
+  border-radius: 12px;
+}
+
+/* IN-R29: unify mobile section radius */
+@media (max-width: 520px) {
+  #part03-integrated > .section01,
+  #part03-integrated > .section02,
+  #part03-integrated .module-c4s03 .chapter,
+  #part03-integrated .module-c4s04 .chapter {
+    border-radius: 10px;
+  }
+}
+/* IN-R31: space between improvement flow and case study */
+#part03-integrated .module-c5 .improvement-section > .cycle-list + .case-card {
+  margin-top: 16px;
+}
+
+/* IN-R32: spacing before chapter dividers */
+#part03-integrated > .module-c4s04 + .chapter-intro,
+#part03-integrated > .module-c5 + .chapter-intro {
+  margin-top: 24px;
+}
+/* IN-R33: mobile collaboration diagram details */
+#part03-integrated .section01 .collaboration-mobile-details {
+    display: none;
+}
+
+@media (max-width: 520px) {
+    #part03-integrated .section01 .collaboration-mobile-details {
+        display: block;
+        margin-top: 12px;
+        border: 1px solid #D3E5DE;
+        border-radius: 10px;
+        background: #FFFFFF;
+        color: #173D3F;
+    }
+
+    #part03-integrated .section01
+    .collaboration-mobile-details summary {
+        box-sizing: border-box;
+        min-height: 44px;
+        padding: 10px 12px;
+        color: #024D50;
+        font-size: .96rem;
+        font-weight: 700;
+        line-height: 1.6;
+        cursor: pointer;
+    }
+
+    #part03-integrated .section01
+    .collaboration-mobile-details summary:focus-visible {
+        outline: 2px solid #009292;
+        outline-offset: 2px;
+    }
+
+    #part03-integrated .section01
+    .collaboration-detail-content {
+        display: grid;
+        gap: 10px;
+        padding: 0 12px 12px;
+    }
+
+    #part03-integrated .section01
+    .collaboration-detail-content article {
+        min-width: 0;
+        padding: 12px;
+        border-radius: 8px;
+        background: #E7F2EE;
+    }
+
+    #part03-integrated .section01
+    .collaboration-detail-content h4 {
+        margin: 0 0 6px;
+        color: #024D50;
+        font-size: .96rem;
+        font-weight: 700;
+        line-height: 1.6;
+    }
+
+    #part03-integrated .section01
+    .collaboration-detail-content ul {
+        margin: 0;
+        padding-left: 1.2em;
+        list-style: disc;
+        color: #173D3F;
+        font-size: .96rem;
+        font-weight: 500;
+        line-height: 1.8;
+    }
+
+    #part03-integrated .section01
+    .collaboration-detail-content > p {
+        margin: 0;
+        color: #173D3F;
+        font-size: .96rem;
+        font-weight: 500;
+        line-height: 1.8;
+    }
+}
