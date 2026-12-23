@@ -546,3 +546,21 @@ html{scroll-padding-top:18px}
   object-fit: contain;
   object-position: center;
 }
+
+@media (min-width: 1101px) {
+  .works-grid > .work-card:nth-child(2) h3 { min-height: 2lh; }
+  .works-grid > .work-card:nth-child(3) > p { min-height: 4lh; }
+}
+
+.work-card__image--sato {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 50% 45%;
+  row-gap: 5%;
+}
+
+.work-card__image--sato > img {
+  min-width: 0;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center top;
+}
